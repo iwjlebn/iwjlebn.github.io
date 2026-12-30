@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>伊拉奧德物語 The Legend of Ilaod</title>
+<meta name="description" content="《伊拉奧德物語》是繁體中文的像素風動作角色扮演遊戲。選一位英雄，走遍伊拉奧德大陸，找回失蹤的共主，重新點亮希望聖火。">
+<meta property="og:title" content="伊拉奧德物語 The Legend of Ilaod">
+<meta property="og:description" content="繁體中文像素風動作角色扮演遊戲">
+<meta property="og:image" content="https://iwjlebn.github.io/ilaod/img/share.jpg">
+<meta name="theme-color" content="#241634">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+.hero{background:var(--deep)}
+.hero img{width:100%;max-height:88vh;object-fit:cover;object-position:50% 12%;image-rendering:auto}
+.lead{background:var(--plum);padding:44px 0 72px}
+.lead .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px 64px;align-items:start}
+.lead h1{font-size:clamp(28px,4vw,44px)}
+.lead p{margin-top:16px;max-width:36em}
+.soon{background:var(--wheat);color:var(--deep);padding:20px 24px;font-weight:700}
+.soon span{display:block;font-weight:400;font-size:16px;margin-top:4px}
+.story{background:var(--deep);padding:80px 0}
+.story ol{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:44px}
+.story li{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 40px;align-items:center}
+.story li:nth-child(even) img{order:2}
+.story img{width:100%}
+.story p{margin-top:10px;color:#e6dcf0}
+.who{background:var(--wheat);color:var(--deep);padding:80px 0}
+.who ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 24px}
+.who img{width:100%;background:#f3ecdc}
+.who h3{margin-top:16px;font-size:24px}
+.who b{display:block}
+.who p{font-size:16px;line-height:1.75;margin-top:6px}
+.see{background:var(--grass);padding:80px 0}
+.see ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}
+.see img{width:100%}.see li p{margin-top:8px}
+.ask{background:var(--plum);padding:80px 0}
+.ask dl{margin:32px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px}
+.ask dt{font-weight:700;font-size:19px}.ask dd{margin:6px 0 0;color:#e6dcf0}
+@media(max-width:900px){.who ul{grid-template-columns:repeat(2,minmax(0,1fr))}.lead .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){body{font-size:16px}.story li,.see ul,.ask dl{grid-template-columns:minmax(0,1fr)}.story li:nth-child(even) img{order:0}.story,.who,.see,.ask{padding:56px 0}.lead{padding:32px 0 48px}}
+@media(max-width:420px){.who ul{gap:28px 16px}.who h3{font-size:20px}}
+</style>
+</head>
+<body>
+<header class="hero"><img src="img/title.webp" width="1024" height="576" alt="伊拉奧德物語，The Legend of Ilaod：披著斗篷的旅人提著油燈，沿著麥田小路走向遠方的城堡"></header>
+<main>
+<section class="lead"><div class="in">
+<div><h1><span style="display:inline-block">聖火熄滅的那一夜，</span><span style="display:inline-block">共主失蹤了</span></h1>
+<p>《伊拉奧德物語》是一款繁體中文的像素風動作角色扮演遊戲。你是一位無名旅人，從尤拉爾的一間酒館出發，走訪城鎮、打聽消息、對抗魔物，查出聖火為什麼熄滅。</p></div>
+<div class="soon">Google Play 即將推出<span>Android 手機與平板，橫向畫面</span></div>
+</div></section>
+
+<section class="story" id="story"><div class="in"><h2>四族的盟約，正在瓦解</h2>
+<ol>
+<li><img src="img/pact.jpg" width="960" height="540" loading="lazy" alt="四大部族的代表圍著祭壇上的聖火"><div><h3>信實盟約</h3><p>三十年前，共主瓦恩說服四大部族放下刀劍，在庫巴會所共同點燃希望聖火。有燈火的地方，莊稼豐收，魔物也變得溫順。</p></div></li>
+<li><img src="img/lost.jpg" width="960" height="540" loading="lazy" alt="夜裡的湖面上，船隊起火燃燒"><div><h3>共主失蹤</h3><p>三個月前，共主的船隊在卡達加納湖遇上濃霧。天亮時，水面上只剩殘破的船板。同一夜，聖火也熄滅了。</p></div></li>
+<li><img src="img/cities.jpg" width="960" height="540" loading="lazy" alt="兩位領主站在城牆上，遠方軍隊對峙"><div><h3>雙城對峙</h3><p>尤拉爾與卡貝雅萬互相猜疑，兩座城關上城門，邊境上的軍隊越聚越多。內戰一觸即發。</p></div></li>
+</ol></div></section>
+
+<section class="who" id="heroes"><div class="in"><h2>選擇你的英雄</h2>
+<ul>
+<li><img src="img/knight.webp" width="360" height="376" loading="lazy" alt="身穿銀色盔甲的雅明斯衛士"><h3>雅明斯衛士</h3><b>防禦最高</b><p>來自遠方海島的禁衛軍官，受共主賞識，借調到伊拉奧德維持治安。</p></li>
+<li><img src="img/valkyrie.webp" width="360" height="376" loading="lazy" alt="金色長髮的達雅女戰士"><h3>達雅女戰士</h3><b>速度最快</b><p>來自北方雪山，個性剛烈、身手矯健，曾在危機中拯救全族。</p></li>
+<li><img src="img/barbarian.webp" width="360" height="376" loading="lazy" alt="身材魁梧的蠻族角鬥士"><h3>蠻族角鬥士</h3><b>力量最大</b><p>巴萬族的角鬥士冠軍，能徒手與棕熊搏鬥。脾氣火爆，本性善良。</p></li>
+<li><img src="img/dwarf.webp" width="360" height="376" loading="lazy" alt="紅鬍子、手持戰錘的矮人族勇士"><h3>矮人族勇士</h3><b>生命最多</b><p>來自愛好和平的撒夏矮人族，為守護自然與和平而戰。</p></li>
+</ul></div></section>
+
+<section class="see" id="screens"><div class="in"><h2>走進伊拉奧德</h2>
+<ul>
+<li><img src="img/s-palace.webp" width="1280" height="720" loading="lazy" alt="遊戲畫面：尤拉爾王城門口與兩名衛兵"><p>尤拉爾王城，攝政王邦索就在裡面。</p></li>
+<li><img src="img/s-tavern.webp" width="1280" height="720" loading="lazy" alt="遊戲畫面：海波酒館內的吧台與客人"><p>海波酒館，旅程開始的地方。</p></li>
+<li><img src="img/s-town.webp" width="1280" height="720" loading="lazy" alt="遊戲畫面：白天的卡貝雅萬街道與攤位"><p>白天的卡貝雅萬，街上有攤販和行人。</p></li>
+<li><img src="img/s-night.webp" width="1280" height="720" loading="lazy" alt="遊戲畫面：夜晚的卡貝雅萬街道，只有燈光照亮周圍"><p>同一條街，入夜之後。</p></li>
+<li><img src="img/s-throne.webp" width="1280" height="720" loading="lazy" alt="遊戲畫面：鋪著紅毯的王座廳"><p>謁見王座廳裡的人。</p></li>
+<li><img src="img/s-dungeon.webp" width="1280" height="720" loading="lazy" alt="遊戲畫面：火把照亮的地下石造通道"><p>火燎焦原的地下通道。</p></li>
+</ul></div></section>
+
+<section class="ask" id="faq"><div class="in"><h2>常見問題</h2>
+<dl>
+<div><dt>需要連上網路嗎？</dt><dd>不用。安裝之後就能離線遊玩，也不需要註冊帳號。</dd></div>
+<div><dt>有廣告或內購嗎？</dt><dd>沒有廣告，也沒有內購項目。</dd></div>
+<div><dt>進度怎麼保存？</dt><dd>在遊戲裡睡一覺就會存檔。存檔放在你的裝置上，移除遊戲前請留意。</dd></div>
+<div><dt>遊戲裡的賭場會用到真錢嗎？</dt><dd>不會。賭場只使用遊戲裡的金幣，金幣不能用真錢購買，也不能換成現金或獎品。</dd></div>
+<div><dt>遇到問題要找誰？</dt><dd>請寄信到 <a href="mailto:iwjlebn@gmail.com">iwjlebn@gmail.com</a>，並附上手機型號和發生的狀況。</dd></div>
+<div><dt>會收集我的資料嗎？</dt><dd>我們不會收集。詳細說明請看<a href="privacy.html">隱私權政策</a>。</dd></div>
+</dl></div></section>
+</main>
+<footer><div class="in"><span>© 2026 位許</span><nav><a href="../index.html">所有遊戲</a><a href="privacy.html">隱私權政策</a><a href="mailto:iwjlebn@gmail.com">聯絡我們</a></nav></div></footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+@font-face{font-family:"Ilaod Pixel";src:url(font/cubic11-subset.woff2) format("woff2");font-display:swap}
+:root{--plum:#35224a;--deep:#241634;--wheat:#eab04a;--sky:#f6c9a0;--grass:#2f5a34;--paper:#ffffff;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--deep);color:#fff;font:17px/1.8 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Ilaod Pixel","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-weight:400;line-height:1.25;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.5vw,46px)}h3{font-size:26px}p{margin:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--wheat);outline-offset:3px}
+.in{width:min(1160px,100% - 40px);margin-inline:auto}
+footer{background:var(--deep);color:#e6dcf0;padding:36px 0;font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:0 24px}footer nav a{padding:10px 0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

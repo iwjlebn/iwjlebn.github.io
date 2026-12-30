@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>位許</title>
+<meta name="description" content="位許的遊戲作品、隱私權政策與聯絡方式">
+<link rel="icon" href="ilaod/img/icon.png">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#1b1722;font:17px/1.8 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+.in{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,p{margin:0}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.2;font-weight:800}
+header{padding:56px 0 40px}header p{margin-top:10px}
+a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid #1b1722;outline-offset:3px}
+.game{background:var(--bg);color:var(--ink)}
+.game .art{display:block}.game img{display:block;width:100%;height:auto;max-height:70vh;object-fit:cover;object-position:50% 12%}
+.game .in{padding:32px 0 44px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+.game h2{font-size:clamp(26px,3.6vw,38px);line-height:1.3}.game p{margin-top:8px;max-width:36em}
+.go{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:flex-end}
+.go a{padding:10px 0}.go a:first-child{background:var(--btn);color:var(--btnink);padding:12px 22px;font-weight:700;text-decoration:none}
+footer{padding:40px 0 56px}
+@media(max-width:760px){body{font-size:16px}header{padding:36px 0 28px}.game .in{grid-template-columns:minmax(0,1fr)}.go{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="in"><h1>位許</h1><p>我們開發的遊戲都在這裡。</p></div></header>
+<main>
+<!-- 一款遊戲一個 article；新遊戲複製這一段，改資料夾名稱、文字和顏色 -->
+<article class="game" style="--bg:#35224a;--ink:#fff;--btn:#eab04a;--btnink:#241634">
+<a class="art" href="ilaod/index.html"><img src="ilaod/img/title.webp" width="1024" height="576" alt="伊拉奧德物語 The Legend of Ilaod"></a>
+<div class="in"><div><h2>伊拉奧德物語</h2><p>繁體中文的像素風動作角色扮演遊戲。選一位英雄，查出聖火為什麼熄滅。Google Play 即將推出。</p></div>
+<div class="go"><a href="ilaod/index.html">看遊戲介紹</a><a href="ilaod/privacy.html">隱私權政策</a></div></div>
+</article>
+</main>
+<footer><div class="in"><p>聯絡信箱：<a href="mailto:iwjlebn@gmail.com">iwjlebn@gmail.com</a></p><p>© 2026 位許</p></div></footer>
+</body>
+</html>
